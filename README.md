@@ -56,7 +56,7 @@ Here are some ideas to get you started:
 <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> 
 </p>
 
-<p>&nbsp;<a><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dghorai&show_icons=true&locale=en&layout=compact" alt="dghorai" /></a>&nbsp;&nbsp;<a><img align="center" src="https://github-readme-stats.vercel.app/api?username=dghorai&show_icons=true&locale=en" alt="dghorai" /></a></p>
+<!-- <p>&nbsp;<a><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dghorai&show_icons=true&locale=en&layout=compact" alt="dghorai" /></a>&nbsp;&nbsp;<a><img align="center" src="https://github-readme-stats.vercel.app/api?username=dghorai&show_icons=true&locale=en" alt="dghorai" /></a></p> -->
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dghorai&label=Profile%20views&color=0e75b6&style=flat" alt="dghorai" /> </p>
 
